@@ -1,4 +1,4 @@
-![https://drive.google.com/file/d/14q7Xdd-fAUcRyxaLpazgvfG2Uommn231/view?usp=sharing](https://drive.google.com/file/d/14q7Xdd-fAUcRyxaLpazgvfG2Uommn231/view?usp=sharing)
+![fdcc76be-39f4-4789-9b90-dc768454b2f4.png](fdcc76be-39f4-4789-9b90-dc768454b2f4.png)
 
 # Working title
 
